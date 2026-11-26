@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Agent Assurance Commons</title>
+  <meta name="description" content="A public architecture for inspecting, rechecking, and contesting evidence-backed AI agent assurance claims.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2f3a'/%3E%3Cpath d='M18 43V21h10c7 0 11 4 11 10s-4 10-11 10h-4v2zm6-8h4c3 0 5-1 5-4s-2-4-5-4h-4z' fill='%23f1b86a'/%3E%3Ccircle cx='45' cy='43' r='5' fill='%2386d4c6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav aria-label="Page sections">
+      <a href="#flow">Flow</a><a href="#map">Components</a><a href="#status">Status</a><a href="#limits">Limits</a>
+    </nav>
+    <p class="eyebrow">Open research architecture</p>
+    <h1>Open Agent Assurance Commons</h1>
+    <p class="lead">Help small organizations see what an AI-agent assurance claim actually measured, what remains unknown, and whether the result still applies after the system changes.</p>
+    <div class="claim-ceiling"><strong>Current ceiling:</strong> a public-interest architecture with explicit ownership boundaries; no integrated OAAC workbench or user-benefit result yet.</div>
+    <p class="hero-actions"><a class="primary-action" href="ARCHITECTURE.md">Read the architecture</a><a href="STATUS.md">Read the evidence limits</a></p>
+  </header>
+
+  <main>
+    <section id="flow" class="section">
+      <p class="kicker">The user-visible path</p>
+      <h2>From a claim to a decision without hiding the gaps</h2>
+      <div class="flow" role="list">
+        <article role="listitem"><span>01</span><h3>Ask</h3><p>State one bounded deployment question.</p></article>
+        <article role="listitem"><span>02</span><h3>Exercise</h3><p>Run or import an existing evaluation.</p></article>
+        <article role="listitem"><span>03</span><h3>Observe</h3><p>Keep counter-evidence, missing observation, and processing errors distinct.</p></article>
+        <article role="listitem"><span>04</span><h3>Preserve</h3><p>Bind the finding to source, scope, rule, and revision.</p></article>
+        <article role="listitem"><span>05</span><h3>Recheck</h3><p>Mark old results stale when the subject changes.</p></article>
+        <article role="listitem"><span>06</span><h3>Decide</h3><p>Let a person accept, reject, limit, or contest the claim.</p></article>
+      </div>
+    </section>
+
+    <section id="map" class="section dark">
+      <div class="section-heading">
+        <div><p class="kicker">Machine-readable public map</p><h2>Independent projects, explicit contracts</h2></div>
+        <div class="filters" aria-label="Filter components">
+          <button class="active" data-filter="ALL">All</button>
+          <button data-filter="IMPLEMENTED">Implemented</button>
+          <button data-filter="PARTIAL">Partial</button>
+          <button data-filter="REFERENCE">Reference</button>
+          <button data-filter="PLANNED">Planned</button>
+          <button data-filter="EXTERNAL">External</button>
+        </div>
+      </div>
+      <div id="component-grid" class="component-grid" aria-live="polite"></div>
+      <noscript><p>Enable JavaScript to render the component registry. The same information is available in component-registry.json.</p></noscript>
+    </section>
+
+    <section id="status" class="section split">
+      <div>
+        <p class="kicker">Target end-to-end path</p>
+        <h2>OAAC begins after evidence is produced</h2>
+        <pre><code>Bounded assurance question
+  → existing runner or imported record
+  → CPP source capsule and preservation check
+  → optional AIREP runtime records
+  → OAAC review, contestation, and recheck
+  → human decision</code></pre>
+      </div>
+      <div class="fact-panel">
+        <p><strong>Claim Preservation Profile</strong> is the single canonical home for claim schemas, preservation rules, validators, source capsules, and adapters.</p>
+        <p><strong>OAAC</strong> owns the human question, review, contestation, revision-aware recheck, local workbench, scenario commons, and stewardship workflow.</p>
+        <p>Measurement Axioms, CPP, AIREP, external runners, and two individual Internet-Drafts remain separate projects with their own limits.</p>
+        <p>The architecture viewer is not the planned OAAC workbench; every OAAC-owned capability remains explicitly planned.</p>
+      </div>
+    </section>
+
+    <section id="limits" class="section limits">
+      <p class="kicker">No badge can erase these boundaries</p>
+      <h2>What this does not establish</h2>
+      <ul>
+        <li>No certification or universal safety verdict.</li>
+        <li>No proof that every relevant effect was observed.</li>
+        <li>No independent implementation, external user, or production deployment yet.</li>
+        <li>No IETF endorsement or standard status for the individual drafts.</li>
+        <li>No requirement to use a private Phionyx runtime or hosted service.</li>
+        <li>No private product source, customer data, or proprietary algorithm is included.</li>
+      </ul>
+      <p><a href="IP_BOUNDARY.md">Read the public/private source and license boundary.</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Experimental public-interest research. Inclusion does not imply endorsement, partnership, conformance, or production readiness.</p>
+    <p><a href="README.md">Overview</a> · <a href="ARCHITECTURE.md">Architecture</a> · <a href="STATUS.md">Status</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="GOVERNANCE.md">Governance</a> · <a href="component-registry.json">Registry</a></p>
+  </footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

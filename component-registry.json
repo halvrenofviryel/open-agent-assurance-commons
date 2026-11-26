@@ -1,0 +1,168 @@
+{
+  "schema": "oaac.component-registry.v0.4",
+  "status_date": "2026-11-26",
+  "claim_ceiling": "OAAC has a public-interest architecture and explicit ownership boundaries. No integrated OAAC workbench, user-benefit result, independent implementation, or deployment is yet established.",
+  "ownership_boundary": {
+    "canonical_claim_repository": "claim-preservation-profile",
+    "oaac_owns": [
+      "assurance-question workflow",
+      "review and contestation record",
+      "revision-aware recheck workflow",
+      "local-first workbench",
+      "scenario commons and stewardship"
+    ],
+    "oaac_does_not_own": [
+      "a second claim schema",
+      "a second claim-preservation validator",
+      "runtime evidence production",
+      "universal safety verdicts"
+    ]
+  },
+  "maturity_values": ["IMPLEMENTED", "PARTIAL", "REFERENCE", "PLANNED", "EXTERNAL"],
+  "components": [
+    {
+      "id": "claim-preservation-profile",
+      "name": "Claim Preservation Profile",
+      "role": "Canonical public home for claim-preservation rules, conformance, validation, source capsules, source adapters, and mapping-loss records.",
+      "maturity": "IMPLEMENTED",
+      "oaac_relation": "CANONICAL_CLAIM_REPOSITORY",
+      "url": "https://github.com/halvrenofviryel/claim-preservation-profile",
+      "evidence": "Public main revision e1c6127 includes the v0.1 profile, 37 conformance fixtures, reference validator, tests, and a non-normative source-capsule component with bounded adapters and fixtures.",
+      "limits": "Experimental author proposal; source-capsule is unreleased and non-normative; no independent reproduction, deployment evidence, standards status, or OAAC conformance claim.",
+      "license": "CC-BY-4.0 specification/documentation/fixtures and Apache-2.0 executable code; source-capsule remains Apache-2.0",
+      "incorporation": "RECORD_CONTRACT_ONLY; OAAC does not copy or redefine the claim model"
+    },
+    {
+      "id": "measurement-axioms",
+      "name": "Measurement Axioms",
+      "role": "Define measurement and verdict discipline, including that absence is not a result.",
+      "maturity": "REFERENCE",
+      "oaac_relation": "PUBLIC_FOUNDATION",
+      "url": "https://github.com/halvrenofviryel/measurement-axioms",
+      "evidence": "Public doctrine, specification, reference code, tests, and self-audit.",
+      "limits": "Inclusion does not establish OAAC conformance or independent reproduction.",
+      "license": "CC-BY-4.0",
+      "incorporation": "REFERENCE_ONLY; no source copied into OAAC"
+    },
+    {
+      "id": "airep",
+      "name": "AI Runtime Evidence Protocol",
+      "role": "Represent experimental decision, control-delivery, execution, and observed-effect evidence.",
+      "maturity": "IMPLEMENTED",
+      "oaac_relation": "OPTIONAL_RUNTIME_EVIDENCE",
+      "url": "https://github.com/halvrenofviryel/ai-runtime-evidence-protocol",
+      "evidence": "Public experimental schemas, fixtures, producer and verifier tooling.",
+      "limits": "Not an IETF standard, certification, semantic-truth guarantee, or proof of complete observation.",
+      "license": "Apache-2.0 code; CC-BY-4.0 specification and schemas",
+      "incorporation": "OPTIONAL_RECORD_CONTRACT; no source copied into OAAC"
+    },
+    {
+      "id": "claim-preservation-draft",
+      "name": "Claim-Preserving Exchange of AI Evaluation Evidence",
+      "role": "Describe format-neutral preservation requirements for evaluation claims.",
+      "maturity": "REFERENCE",
+      "oaac_relation": "PUBLIC_RESEARCH_REFERENCE",
+      "url": "https://datatracker.ietf.org/doc/draft-abak-ai-evaluation-claim-preservation/",
+      "evidence": "Active individual Internet-Draft.",
+      "limits": "Individual draft; not an IETF standard, working-group adoption, or endorsement.",
+      "license": "IETF Trust legal provisions and document notices",
+      "incorporation": "REFERENCE_ONLY; no draft text incorporated"
+    },
+    {
+      "id": "control-delivery-draft",
+      "name": "Agent Control Delivery Evidence",
+      "role": "Separate control request, delivery, enforcement, execution, and observed effect.",
+      "maturity": "REFERENCE",
+      "oaac_relation": "PUBLIC_RESEARCH_REFERENCE",
+      "url": "https://datatracker.ietf.org/doc/draft-abak-agent-control-delivery-evidence/",
+      "evidence": "Active individual Internet-Draft.",
+      "limits": "Individual draft; not an IETF standard, working-group adoption, or endorsement.",
+      "license": "IETF Trust legal provisions and document notices",
+      "incorporation": "REFERENCE_ONLY; no draft text incorporated"
+    },
+    {
+      "id": "external-eval-runners",
+      "name": "External evaluation runners",
+      "role": "Run evaluations and produce source records admitted through bounded CPP adapters.",
+      "maturity": "EXTERNAL",
+      "oaac_relation": "EXTERNAL_RUNNER",
+      "url": "https://inspect.aisi.org.uk/",
+      "evidence": "CPP main contains version-pinned first-party compatibility probes for selected Inspect AI and Promptfoo fields in its non-normative source-capsule component.",
+      "limits": "No affiliation or endorsement; OAAC does not replace the runners or claim full format coverage.",
+      "license": "External project terms",
+      "incorporation": "SOURCE_EXPORT_ONLY; external tools are not vendored"
+    },
+    {
+      "id": "oaac-question-workflow",
+      "name": "OAAC assurance-question workflow",
+      "role": "Let a person state a bounded practical question, required observations, decision context, and explicit non-claims without defining another claim schema.",
+      "maturity": "PLANNED",
+      "oaac_relation": "OAAC_OWNED_WORKFLOW",
+      "url": "https://github.com/halvrenofviryel/open-agent-assurance-commons/blob/main/ROADMAP.md",
+      "evidence": "Architecture and workflow definition only.",
+      "limits": "No stable contract, implementation, usability result, or independent review.",
+      "license": "Apache-2.0 for future OAAC repository contributions",
+      "incorporation": "OAAC_OWNED; references CPP records rather than redefining them"
+    },
+    {
+      "id": "oaac-review-case",
+      "name": "OAAC review and contestation record",
+      "role": "Record a participant's challenge, response, decision, unresolved disagreement, and recheck request without rewriting source evidence.",
+      "maturity": "PLANNED",
+      "oaac_relation": "OAAC_OWNED_WORKFLOW",
+      "url": "https://github.com/halvrenofviryel/open-agent-assurance-commons/blob/main/ROADMAP.md",
+      "evidence": "Architecture definition only.",
+      "limits": "No schema, implementation, governance process, or user evidence yet.",
+      "license": "Apache-2.0 for future OAAC repository contributions",
+      "incorporation": "OAAC_OWNED; stores references and review events, not duplicate claim truth"
+    },
+    {
+      "id": "oaac-local-workbench",
+      "name": "OAAC local-first workbench",
+      "role": "Give small organizations a local interface to inspect CPP and optional AIREP records, compare revisions, contest results, and request rechecks without a mandatory hosted service.",
+      "maturity": "PLANNED",
+      "oaac_relation": "OAAC_OWNED_USER_LAYER",
+      "url": "https://github.com/halvrenofviryel/open-agent-assurance-commons/blob/main/ROADMAP.md",
+      "evidence": "This package contains an architecture viewer, not the claimed workbench.",
+      "limits": "No integrated workflow, installer, security assessment, accessibility result, external user, or production deployment.",
+      "license": "Apache-2.0 for future OAAC repository contributions",
+      "incorporation": "OAAC_OWNED; consumes public contracts through bounded interfaces"
+    },
+    {
+      "id": "scenario-profile-commons",
+      "name": "Scenario commons",
+      "role": "Host reusable public-interest questions, observation requirements, counterexamples, fixtures, and disagreement records.",
+      "maturity": "PLANNED",
+      "oaac_relation": "OAAC_OWNED_COMMONS_LAYER",
+      "url": "https://github.com/halvrenofviryel/open-agent-assurance-commons/blob/main/ROADMAP.md",
+      "evidence": "Design goal; existing bounded fixtures remain owned by their source repositories.",
+      "limits": "No shared governance, independent maintainers, general corpus, or contribution evidence.",
+      "license": "Apache-2.0 for future OAAC repository contributions",
+      "incorporation": "OAAC_OWNED; imports only reviewed, rights-cleared contributions"
+    },
+    {
+      "id": "oaac-stewardship",
+      "name": "Plural OAAC stewardship",
+      "role": "Maintain open workflow contracts without making one vendor the sole acceptance authority.",
+      "maturity": "PLANNED",
+      "oaac_relation": "OAAC_OWNED_GOVERNANCE_LAYER",
+      "url": "https://github.com/halvrenofviryel/open-agent-assurance-commons/blob/main/GOVERNANCE.md",
+      "evidence": "Governance direction only.",
+      "limits": "No multi-party governance body, contributor base, or independent implementation exists.",
+      "license": "Apache-2.0 for repository content; governance terms not yet established",
+      "incorporation": "OAAC_OWNED; no governance implementation incorporated"
+    }
+  ],
+  "relations": [
+    {"from": "measurement-axioms", "to": "claim-preservation-profile", "type": "CONSTRAINS_VERDICTS", "status": "REFERENCE"},
+    {"from": "claim-preservation-draft", "to": "claim-preservation-profile", "type": "INFORMS_PRESERVATION", "status": "REFERENCE"},
+    {"from": "external-eval-runners", "to": "claim-preservation-profile", "type": "SOURCE_EXPORT", "status": "PARTIAL"},
+    {"from": "claim-preservation-profile", "to": "oaac-review-case", "type": "SUPPLIES_CLAIM_RECORDS", "status": "PLANNED"},
+    {"from": "airep", "to": "oaac-review-case", "type": "SUPPLIES_OPTIONAL_RUNTIME_RECORDS", "status": "PLANNED"},
+    {"from": "control-delivery-draft", "to": "oaac-review-case", "type": "INFORMS_REVIEW_DISTINCTIONS", "status": "REFERENCE"},
+    {"from": "oaac-question-workflow", "to": "external-eval-runners", "type": "REQUESTS_BOUNDED_EXERCISE", "status": "PLANNED"},
+    {"from": "oaac-review-case", "to": "oaac-local-workbench", "type": "PRESENTS_REVIEW_HISTORY", "status": "PLANNED"},
+    {"from": "scenario-profile-commons", "to": "oaac-question-workflow", "type": "SUPPLIES_REUSABLE_QUESTIONS", "status": "PLANNED"},
+    {"from": "oaac-stewardship", "to": "scenario-profile-commons", "type": "GOVERNS_CONTRIBUTION", "status": "PLANNED"}
+  ]
+}
